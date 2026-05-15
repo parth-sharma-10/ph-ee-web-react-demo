@@ -3,7 +3,7 @@
 A working replacement for the Angular Operations App (`ph-ee-operations-web`),
 wired end-to-end against a local Mifos Gazelle deployment on Colima. Real
 Keycloak login, real PH-EE batches API, real Camunda Operate workflow data —
-plus a mock-mode fallback for offline demos.
+plus a mock-mode fallback for offline demos.(ph-ee-operations-web/mock-ui)
 
 | | |
 |---|---|
