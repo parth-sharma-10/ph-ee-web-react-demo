@@ -1,0 +1,14 @@
+.container {
+  width: 90%;
+}
+
+.account-wrap {
+  flex-wrap: wrap;
+  width: 100%;
+
+  mifosx-voucher-management,
+  mifosx-vouchers-bulk-import,
+  mifosx-filter-selector {
+    width: 100%;
+  }
+}

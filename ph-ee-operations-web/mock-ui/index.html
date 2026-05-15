@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payment Hub EE — Operations</title>
+    <!--
+      Runtime env injection: in Kubernetes, the nginx entrypoint runs
+      `envsubst < /usr/share/nginx/html/assets/env.template.js > .../env.js`,
+      replacing this stub with real values from PH_* pod env vars. Loaded
+      before the React bundle. Path mirrors the Angular operations-web image
+      so the React dist is a drop-in replacement (no CMD override required).
+    -->
+    <script src="/assets/env.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
